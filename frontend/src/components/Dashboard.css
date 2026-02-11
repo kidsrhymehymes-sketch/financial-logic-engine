@@ -1,0 +1,63 @@
+/* frontend/src/components/Dashboard.css */
+.dashboard-container {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 40px 20px;
+  font-family: 'Inter', sans-serif;
+}
+
+.dashboard-header {
+  text-align: center;
+  margin-bottom: 50px;
+}
+
+.dashboard-header h1 { color: #1e293b; font-size: 2.5rem; margin-bottom: 10px; }
+.dashboard-header p { color: #64748b; font-size: 1.1rem; }
+
+.projects-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 25px;
+}
+
+.project-card {
+  background: white;
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+  padding: 25px;
+  cursor: pointer;
+  transition: transform 0.2s, box-shadow 0.2s;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.project-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 20px rgba(0,0,0,0.05);
+  border-color: #3b82f6;
+}
+
+.icon-box { font-size: 30px; width: 60px; height: 60px; display: flex; align-items: center; justify-content: center; border-radius: 12px; background: #f1f5f9; }
+
+.badge {
+  font-size: 12px; font-weight: bold; text-transform: uppercase; padding: 4px 8px; border-radius: 4px;
+}
+.badge.Junior { background: #dcfce7; color: #166534; }
+.badge.Associate { background: #dbeafe; color: #1e40af; }
+.badge.Senior { background: #f3e8ff; color: #6b21a8; }
+
+.card-content h3 { margin: 10px 0 5px 0; color: #1e293b; }
+.card-content p { color: #64748b; font-size: 14px; line-height: 1.5; }
+
+.launch-btn {
+  margin-top: auto;
+  background: transparent;
+  border: 1px solid #e2e8f0;
+  padding: 8px;
+  border-radius: 6px;
+  color: #3b82f6;
+  font-weight: 600;
+  cursor: pointer;
+}
+.project-card:hover .launch-btn { background: #3b82f6; color: white; border-color: #3b82f6; }
